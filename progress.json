@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:28:24.891Z",
+  "generated_at": "2026-12-03T09:37:06.082Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -503,6 +503,19 @@
       "last_pushed_at": "2026-12-03T08:28:23.695Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:803": {
+      "kind": "problem",
+      "id": "803",
+      "title": "Mini-Batch Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/803",
+      "path": "problems/0803-mini-batch-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2026-12-03T09:37:05.096Z",
+      "last_pushed_at": "2026-12-03T09:37:05.096Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
