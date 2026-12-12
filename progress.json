@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:18:25.924Z",
+  "generated_at": "2026-12-12T10:01:46.930Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -638,6 +638,19 @@
       "last_pushed_at": "2026-12-12T09:18:25.001Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:2858": {
+      "kind": "problem",
+      "id": "2858",
+      "title": "The Derivative Along a Path: Multivariable Chain Rule with a Finite-Difference Check",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2858",
+      "path": "problems/2858-the-derivative-along-a-path-multivariable-chain-rule-with-a-finite-difference-check",
+      "first_solved_at": "2026-12-12T10:01:45.767Z",
+      "last_pushed_at": "2026-12-12T10:01:45.767Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
