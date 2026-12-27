@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:51:25.614Z",
+  "generated_at": "2026-12-27T18:52:41.405Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -739,7 +739,7 @@
       "url": "https://www.deep-ml.com/problems/1274",
       "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
       "first_solved_at": "2026-12-27T18:51:24.700Z",
-      "last_pushed_at": "2026-12-27T18:51:24.700Z",
+      "last_pushed_at": "2026-12-27T18:52:40.548Z",
       "language": "python",
       "lines": 10
     }
