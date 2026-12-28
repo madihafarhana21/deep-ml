@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 40 problems · 0 labs · 19 math · 1 intuition
+**61** solved · 40 problems · 0 labs · 19 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-28 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
