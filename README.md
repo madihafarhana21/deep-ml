@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 40 problems · 0 labs · 19 math · 2 intuition
+**62** solved · 41 problems · 0 labs · 19 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-11-14 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Numerical Derivatives: Forward, Centered and Second Differences](https://www.deep-ml.com/problems/2854) | easy | 2026-12-12 | [solution](problems/2854-numerical-derivatives-forward-centered-and-second-differences) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-11-29 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
+| [Regex-Based Text Tokenizer](https://www.deep-ml.com/problems/940) | easy | 2026-12-28 | [solution](problems/0940-regex-based-text-tokenizer) |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-27 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |
 | [Tensor Puzzle: Identity Matrix from Comparisons](https://www.deep-ml.com/problems/1272) | easy | 2026-12-27 | [solution](problems/1272-tensor-puzzle-identity-matrix-from-comparisons) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-27 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
