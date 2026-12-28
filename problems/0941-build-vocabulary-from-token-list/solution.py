@@ -14,4 +14,9 @@ def build_vocab(tokens):
 
     return {tok: i for i, tok in enumerate(sorted_items)}
 
+    # return {tok: i for i, tok in enumerate(sorted(set(tokens)))} enumerate gives (index, item)
+    # we need (item, index)
+    # set() returns unique items 
+    # sorted() returns a list in sorted order - string in alphabetical order
+
     pass
